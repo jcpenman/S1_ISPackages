@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">checkPaidAmount</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ly8gcGlwZWxpbmUKSURhdGFDdXJzb3IgcGlwZWxpbmVDdXJzb3IgPSBwaXBlbGluZS5nZXRDdXJz
+b3IoKTsJCgoJU3RyaW5nCXBhaWQgPSBJRGF0YVV0aWwuZ2V0U3RyaW5nKCBwaXBlbGluZUN1cnNv
+ciwgInBhaWRfYW1vdW50X2luIiApOwoJU3RyaW5nCW5ld0Ftb3VudCA9IElEYXRhVXRpbC5nZXRT
+dHJpbmcoIHBpcGVsaW5lQ3Vyc29yLCAibWF4X2Ftb3VudF9pbiIgKTsKCnBpcGVsaW5lQ3Vyc29y
+LmRlc3Ryb3koKTsKCglTdHJpbmcgbWF4R3JlYXRlciA9ICJmYWxzZSI7CglGbG9hdCBwYWlkRmxv
+YXQgPSBuZXcgRmxvYXQocGFpZCk7CglGbG9hdCBhbW91bnRGbG9hdCA9IG5ldyBGbG9hdChuZXdB
+bW91bnQpOwoKCWlmKGFtb3VudEZsb2F0ID49IHBhaWRGbG9hdCl7CgkJbWF4R3JlYXRlciA9ICJ0
+cnVlIjsgCgl9CgovLyBwaXBlbGluZQpJRGF0YUN1cnNvciBwaXBlbGluZUN1cnNvcl8xID0gcGlw
+ZWxpbmUuZ2V0Q3Vyc29yKCk7CklEYXRhVXRpbC5wdXQoIHBpcGVsaW5lQ3Vyc29yXzEsICJtYXhH
+cmVhdGVyIiwgbWF4R3JlYXRlciApOwpwaXBlbGluZUN1cnNvcl8xLmRlc3Ryb3koKTs=</value>
+</Values>

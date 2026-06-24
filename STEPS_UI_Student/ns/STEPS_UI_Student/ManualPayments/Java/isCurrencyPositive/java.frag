@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">isCurrencyPositive</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ci8vIHBpcGVsaW5lCklEYXRhQ3Vyc29yIHBpcGVsaW5lQ3Vyc29yID0gcGlwZWxpbmUuZ2V0Q3Vy
+c29yKCk7CglTdHJpbmcJY3VycmVuY3lfaW4gPSBJRGF0YVV0aWwuZ2V0U3RyaW5nKCBwaXBlbGlu
+ZUN1cnNvciwgImN1cnJlbmN5X2luIiApOwpwaXBlbGluZUN1cnNvci5kZXN0cm95KCk7CmJvb2xl
+YW4gaXNQb3NpdGl2ZSA9IGZhbHNlOwppZihjdXJyZW5jeV9pbiA9PSBudWxsIHx8IGN1cnJlbmN5
+X2luLmVxdWFscygiIikpIHsKCWN1cnJlbmN5X2luID0gIjAiOwp9CkRvdWJsZSBudW1iZXIgPSBu
+ZXcgRG91YmxlKGN1cnJlbmN5X2luKTsKaWYobnVtYmVyID49IDApIHsKCWlzUG9zaXRpdmUgPSB0
+cnVlOwp9IGVsc2UgewoJaXNQb3NpdGl2ZSA9IGZhbHNlOwp9CgovLyBwaXBlbGluZQpJRGF0YUN1
+cnNvciBwaXBlbGluZUN1cnNvcl8xID0gcGlwZWxpbmUuZ2V0Q3Vyc29yKCk7CklEYXRhVXRpbC5w
+dXQoIHBpcGVsaW5lQ3Vyc29yXzEsICJpc1Bvc2l0aXZlIiwgaXNQb3NpdGl2ZSApOwpwaXBlbGlu
+ZUN1cnNvcl8xLmRlc3Ryb3koKTsK</value>
+</Values>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FLOW VERSION="3.0" CLEANUP="true">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP TIMEOUT="" MODE="STANDALONE">
+  <COMMENT>Original</COMMENT>
+  <MAPTARGET>
+
+<Values version="2.0">
+  <record name="xml" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <array name="rec_fields" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="field_name">studentAppCategories</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">1</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <value name="is_soap_array_encoding_used">false</value>
+        <value name="rec_ref">STEPS_UI_Student.Task.Docs:Category</value>
+      </record>
+    </array>
+  </record>
+</Values>
+</MAPTARGET>
+  <MAPSOURCE>
+
+<Values version="2.0">
+  <record name="xml" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <array name="rec_fields" type="record" depth="1">
+    </array>
+  </record>
+</Values>
+</MAPSOURCE>
+
+  <!-- nodes -->
+
+<MAPSET NAME="Setter" OVERWRITE="true" VARIABLES="false" FIELD="/studentAppCategories;4;1;STEPS_UI_Student.Task.Docs:Category">
+  <DATA ENCODING="XMLValues" I18N="true">
+
+<Values version="2.0">
+  <array name="xml" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="batchTypeCode">31</value>
+      <value name="documentTypeCode">SAS3_PDF</value>
+      <value name="taskType">STUDENTAPPLICATION</value>
+      <value name="categoryName">SAS3ONLINEAPPLICATION</value>
+      <value name="categoryNameDisplayLabel">SAS3 Online Application</value>
+    </record>
+    <record javaclass="com.wm.util.Values">
+      <value name="batchTypeCode">32</value>
+      <value name="documentTypeCode">SAS7_PDF</value>
+      <value name="taskType">STUDENTAPPLICATION</value>
+      <value name="categoryName">SAS7ONLINEAPPLICATION</value>
+      <value name="categoryNameDisplayLabel">SAS7 Online Application</value>
+    </record>
+    <record javaclass="com.wm.util.Values">
+      <value name="batchTypeCode">54</value>
+      <value name="documentTypeCode">WEB_SHORT_APP</value>
+      <value name="taskType">STUDENTAPPLICATION</value>
+      <value name="categoryName">SHORTENEDONLINEAPPLICATION</value>
+      <value name="categoryNameDisplayLabel">Shortened Online Application</value>
+    </record>
+  </array>
+</Values>
+</DATA>
+</MAPSET>
+</MAP>
+</FLOW>

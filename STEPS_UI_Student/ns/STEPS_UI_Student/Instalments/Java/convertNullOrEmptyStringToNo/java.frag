@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">convertNullOrEmptyStringToNo</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ly8gcGlwZWxpbmUKSURhdGFDdXJzb3IgcGlwZWxpbmVDdXJzb3IgPSBwaXBlbGluZS5nZXRDdXJz
+b3IoKTsKCU9iamVjdAlpbnB1dCA9IElEYXRhVXRpbC5nZXQoIHBpcGVsaW5lQ3Vyc29yLCAiaW5w
+dXQiICk7CnBpcGVsaW5lQ3Vyc29yLmRlc3Ryb3koKTsKClN0cmluZyBvdXRwdXQgPSBudWxsOwoK
+aWYoaW5wdXQgIT0gbnVsbCkgewkKCWlmKGlucHV0LnRvU3RyaW5nKCkudHJpbSgpLmVxdWFscygi
+IikgfHwgaW5wdXQudG9TdHJpbmcoKS5lcXVhbHMobnVsbCkgKSB7CgkJb3V0cHV0ID0gIk5vIjsK
+CX0gZWxzZSB7CgkJb3V0cHV0ID0gaW5wdXQudG9TdHJpbmcoKTsKCX0JCn0gZWxzZSB7CglvdXRw
+dXQgPSAiTm8iOwp9CgoKLy8gcGlwZWxpbmUKSURhdGFDdXJzb3IgcGlwZWxpbmVDdXJzb3JfMSA9
+IHBpcGVsaW5lLmdldEN1cnNvcigpOwpJRGF0YVV0aWwucHV0KCBwaXBlbGluZUN1cnNvcl8xLCAi
+b3V0cHV0Iiwgb3V0cHV0ICk7CnBpcGVsaW5lQ3Vyc29yXzEuZGVzdHJveSgpOwo=</value>
+</Values>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">convertEmptyFlagToNull</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ly8gcGlwZWxpbmUKSURhdGFDdXJzb3IgcGlwZWxpbmVDdXJzb3IgPSBwaXBlbGluZS5nZXRDdXJz
+b3IoKTsKCU9iamVjdAlpbnB1dCA9IElEYXRhVXRpbC5nZXQoIHBpcGVsaW5lQ3Vyc29yLCAiaW5w
+dXQiICk7CnBpcGVsaW5lQ3Vyc29yLmRlc3Ryb3koKTsKCglTdHJpbmcgb3V0cHV0ID0gIiI7ICAK
+CVN0cmluZyBpcCA9IFN0cmluZy52YWx1ZU9mKGlucHV0KS50cmltKCk7CgoJaWYgKCBpcC5sZW5n
+dGgoKSA8IDIgICkgIHsKCQlvdXRwdXQgPSBpcDsKCX0gCgovLyBwaXBlbGluZQpJRGF0YUN1cnNv
+ciBwaXBlbGluZUN1cnNvcl8xID0gcGlwZWxpbmUuZ2V0Q3Vyc29yKCk7CklEYXRhVXRpbC5wdXQo
+IHBpcGVsaW5lQ3Vyc29yXzEsICJvdXRwdXQiLCBvdXRwdXQgKTsKcGlwZWxpbmVDdXJzb3JfMS5k
+ZXN0cm95KCk7Cg==</value>
+</Values>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">isMobileValid</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ly8gcGlwZWxpbmUKSURhdGFDdXJzb3IgcGlwZWxpbmVDdXJzb3IgPSBwaXBlbGluZS5nZXRDdXJz
+b3IoKTsKCVN0cmluZwltb2JpbGVOdW1iZXIgPSBJRGF0YVV0aWwuZ2V0U3RyaW5nKCBwaXBlbGlu
+ZUN1cnNvciwgIm1vYmlsZU51bWJlciIgKTsKcGlwZWxpbmVDdXJzb3IuZGVzdHJveSgpOwoKaWYo
+bW9iaWxlTnVtYmVyID09IG51bGwpIHsKCW1vYmlsZU51bWJlciA9ICIiOwp9ClN0cmluZyB2YWx1
+ZSA9ICJmYWxzZSI7ClN0cmluZyBwYXR0ZXJuTW9iaWxlID0gIl5cXCs/W1xcZCAtXSokIjsKaWYo
+bW9iaWxlTnVtYmVyLm1hdGNoZXMocGF0dGVybk1vYmlsZSkpewoJdmFsdWUgPSAidHJ1ZSI7Cn0K
+CgovLyBwaXBlbGluZQpJRGF0YUN1cnNvciBwaXBlbGluZUN1cnNvcl8xID0gcGlwZWxpbmUuZ2V0
+Q3Vyc29yKCk7CklEYXRhVXRpbC5wdXQoIHBpcGVsaW5lQ3Vyc29yXzEsICJ2YWx1ZSIsIHZhbHVl
+ICk7CnBpcGVsaW5lQ3Vyc29yXzEuZGVzdHJveSgpOw==</value>
+</Values>

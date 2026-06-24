@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FLOW VERSION="3.0" CLEANUP="true">
+  <COMMENT>start fee rules</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT>Start Fee Rules</COMMENT>
+
+  <!-- nodes -->
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>calculateFees</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/calculateFees% == &#39;N&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT>calculateFees is set to &#39;N&#39;</COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setZeroFees" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+
+<SEQUENCE NAME="$default" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP TIMEOUT="" MODE="STANDALONE">
+  <COMMENT>Y route ... continue on with flow checks</COMMENT>
+</MAP>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>attendFeeCutOff</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/attendFeeCutOff% == &#39;N&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT>attendFeeCutOff is set to &#39;N&#39;</COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setZeroFees" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>schemeType</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/schemeType% == &#39;P&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT>schemeType is set to &#39;P&#39;</COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setPostgraduateFee" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>P route leads to decision node Postgraduate</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>campusLocation</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/campusLocation% != &#39;1&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT>campusLocation is NOT set to &#39;1&#39;</COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setFeeLoan" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node execute FEE LOAN</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>AHP</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/AHP% == &#39;Y&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setAHP" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node &#39;AHP&#39;</COMMENT>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>commencementYear</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/commencementYear% &lt; 2006" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setStandardFeeRate" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node standardFeeRate</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>feeFactor</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/feeFactor% == &#39;N&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setZeroFees" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>selfFunding</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/selfFunding% == &#39;Y&#39;" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setFeeDifference" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node feeDifference</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+</BRANCH>
+
+<BRANCH TIMEOUT="" LABELEXPRESSIONS="true">
+  <COMMENT>nonPublicFunded</COMMENT>
+
+  <!-- nodes -->
+
+<SEQUENCE NAME="%feesDoc/nonPublicFunded% == &#39;Y&#39; " TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setPrivateFees" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node privateFees</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+
+<EXIT FROM="$flow" SIGNAL="SUCCESS" FAILURE-MESSAGE="">
+  <COMMENT></COMMENT>
+</EXIT>
+</SEQUENCE>
+
+<SEQUENCE NAME="$default" TIMEOUT="" EXIT-ON="FAILURE">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="StEPS_Rules.awardCalcUGPG.ugpgCalcFees.services:setFeeByQualType" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT>leads to decision node execute onQualType</COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="INPUT">
+</MAP>
+
+<MAP MODE="OUTPUT">
+</MAP>
+</INVOKE>
+</SEQUENCE>
+</BRANCH>
+</SEQUENCE>
+</FLOW>

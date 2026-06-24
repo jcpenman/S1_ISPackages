@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">getDoubleDifference</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ci8vIHBpcGVsaW5lCklEYXRhQ3Vyc29yIHBpcGVsaW5lQ3Vyc29yID0gcGlwZWxpbmUuZ2V0Q3Vy
+c29yKCk7CglEb3VibGUJZG91YmxlT25lID0gRG91YmxlLnBhcnNlRG91YmxlKElEYXRhVXRpbC5n
+ZXRTdHJpbmcoIHBpcGVsaW5lQ3Vyc29yLCAiZG91YmxlT25lIiApKTsKCURvdWJsZQlkb3VibGVU
+d28gPSBEb3VibGUucGFyc2VEb3VibGUoSURhdGFVdGlsLmdldFN0cmluZyggcGlwZWxpbmVDdXJz
+b3IsICJkb3VibGVUd28iICkpOwpwaXBlbGluZUN1cnNvci5kZXN0cm95KCk7CkRvdWJsZSBkb3Vi
+bGVEaWZmZXJlbmNlID0gZG91YmxlT25lIC0gZG91YmxlVHdvOwovLyBwaXBlbGluZQpJRGF0YUN1
+cnNvciBwaXBlbGluZUN1cnNvcl8xID0gcGlwZWxpbmUuZ2V0Q3Vyc29yKCk7CklEYXRhVXRpbC5w
+dXQoIHBpcGVsaW5lQ3Vyc29yXzEsICJkb3VibGVEaWZmZXJlbmNlIiwgZG91YmxlRGlmZmVyZW5j
+ZS50b1N0cmluZygpICk7CnBpcGVsaW5lQ3Vyc29yXzEuZGVzdHJveSgpOwo=</value>
+</Values>

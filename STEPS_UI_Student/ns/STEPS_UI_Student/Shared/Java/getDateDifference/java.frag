@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">getDateDifference</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">Ci8vIHBpcGVsaW5lCklEYXRhQ3Vyc29yIHBpcGVsaW5lQ3Vyc29yID0gcGlwZWxpbmUuZ2V0Q3Vy
+c29yKCk7CglEYXRlCWRhdGUxID0gKERhdGUpSURhdGFVdGlsLmdldCggcGlwZWxpbmVDdXJzb3Is
+ICJkYXRlMSIgKTsKCURhdGUJZGF0ZTIgPSAoRGF0ZSlJRGF0YVV0aWwuZ2V0KCBwaXBlbGluZUN1
+cnNvciwgImRhdGUyIiApOwpwaXBlbGluZUN1cnNvci5kZXN0cm95KCk7Cgpsb25nIGRpZmYgPSAo
+KGRhdGUyLmdldFRpbWUoKSAtIGRhdGUxLmdldFRpbWUoKSkgLyAoMTAwMCo2MCo2MCoyNCkpOwoK
+U3RyaW5nIGRpZmZlcmVuY2UgPSBMb25nLnRvU3RyaW5nKGRpZmYpOwoKCi8vIHBpcGVsaW5lCklE
+YXRhQ3Vyc29yIHBpcGVsaW5lQ3Vyc29yXzEgPSBwaXBlbGluZS5nZXRDdXJzb3IoKTsKSURhdGFV
+dGlsLnB1dCggcGlwZWxpbmVDdXJzb3JfMSwgImRpZmZlcmVuY2UiLCBkaWZmZXJlbmNlICk7CnBp
+cGVsaW5lQ3Vyc29yXzEuZGVzdHJveSgpOwo=</value>
+</Values>
